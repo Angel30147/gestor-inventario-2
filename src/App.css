@@ -1,0 +1,49 @@
+:root {
+  --primary-dark: #1a1c23;
+  --accent-color: #f39c12; /* Naranja industrial */
+  --bg-light: #f8f9fa;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light);
+}
+
+.sidebar {
+  background-color: var(--primary-dark) !important;
+  border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-link {
+  color: #a0aec0 !important;
+  transition: 0.3s;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: white !important;
+  background-color: rgba(255,255,255,0.1);
+}
+
+.card-stats {
+  border: none;
+  border-bottom: 4px solid var(--accent-color);
+  transition: transform 0.3s ease;
+}
+
+.card-stats:hover {
+  transform: translateY(-5px);
+}
+
+.icon-box {
+  width: 45px;
+  height: 45px;
+  background: rgba(243, 156, 18, 0.1);
+  color: var(--accent-color);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
